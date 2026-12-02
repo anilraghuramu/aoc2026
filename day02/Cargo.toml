@@ -1,0 +1,12 @@
+[package]
+name = "day02"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+solver = { version = "0.1.0", path = "../solver" }
+
+[build-dependencies]
+cargo-manifest = "0.21.0"
+chrono = "0.4.42"
+reqwest = { version = "0.12.24", features = ["blocking"] }
